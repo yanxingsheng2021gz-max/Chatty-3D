@@ -55,4 +55,4 @@ The portrait at the top is plate 22. The remaining details are grouped by featur
 | ![Silver chain and amethysts](previews/20-chain.jpg) | ![Moris 04 embroidery](previews/21-monogram.jpg) |
 | The chain hangs in a shallow arc with staggered amethyst drops. | A single silver-lilac mark, just to the right of the small knot on the back hem. |
 
-[Image register](images.csv) · [Gallery](index.html)
+[Image register](images.csv) · [Gallery](https://yanxingsheng2021gz-max.github.io/Chatty-3D/)

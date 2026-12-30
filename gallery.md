@@ -55,4 +55,4 @@
 | ![银链与紫晶](previews/20-chain.jpg) | ![Moris 04 刺绣](previews/21-monogram.jpg) |
 | 银链沿腰线轻垂，悬挂的菱形紫晶长短错落。 | 原色的雾银紫丝线。背面看，在裙摆小结的右侧。 |
 
-[图片与版本清单](images.csv) · [图集](index.html?lang=zh)
+[图片与版本清单](images.csv) · [图集](https://yanxingsheng2021gz-max.github.io/Chatty-3D/?lang=zh)
